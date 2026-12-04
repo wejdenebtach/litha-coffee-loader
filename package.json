@@ -1,0 +1,57 @@
+{
+  "name": "litha-coffee-loader-js",
+  "version": "1.0.0",
+  "description": "Un chargement qui a du corps : une modale avec machine à café SVG qui remplit une tasse en fonction de la vraie progression. Vanilla JS, sans dépendance.",
+  "type": "module",
+  "main": "./dist/litha-coffee-loader.cjs",
+  "module": "./dist/litha-coffee-loader.js",
+  "unpkg": "./dist/litha-coffee-loader.umd.js",
+  "jsdelivr": "./dist/litha-coffee-loader.umd.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./dist/litha-coffee-loader.js",
+      "require": "./dist/litha-coffee-loader.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "types",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --mode lib",
+    "build:demo": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run test && npm run build"
+  },
+  "keywords": [
+    "loader",
+    "loading",
+    "modal",
+    "coffee",
+    "espresso",
+    "svg",
+    "animation",
+    "progress",
+    "vanilla-js",
+    "nuit-de-l-info"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wejdenebtach/litha-coffee-loader.git"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

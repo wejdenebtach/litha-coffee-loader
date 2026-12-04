@@ -1,0 +1,167 @@
+<svg class="litha-svg" viewBox="0 0 400 430" xmlns="http://www.w3.org/2000/svg" focusable="false" aria-hidden="true">
+  <defs>
+    <linearGradient id="__ID__-body" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" class="litha-stop-edge"/>
+      <stop offset=".16" class="litha-stop-hi"/>
+      <stop offset=".5" class="litha-stop-mid"/>
+      <stop offset=".84" class="litha-stop-lo"/>
+      <stop offset="1" class="litha-stop-edge"/>
+    </linearGradient>
+    <linearGradient id="__ID__-chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fafbfc"/><stop offset=".22" stop-color="#b4b8bf"/>
+      <stop offset=".46" stop-color="#eef0f2"/><stop offset=".52" stop-color="#868b93"/>
+      <stop offset=".78" stop-color="#c6cacf"/><stop offset="1" stop-color="#6c7179"/>
+    </linearGradient>
+    <linearGradient id="__ID__-chromeH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5d6269"/><stop offset=".28" stop-color="#f6f7f9"/>
+      <stop offset=".55" stop-color="#aeb3b9"/><stop offset="1" stop-color="#555a61"/>
+    </linearGradient>
+    <linearGradient id="__ID__-alcove" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#030304"/><stop offset="1" stop-color="#17171a"/>
+    </linearGradient>
+    <linearGradient id="__ID__-sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".25" stop-color="#fff" stop-opacity=".07"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="__ID__-glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity=".30"/><stop offset=".3" stop-color="#fff" stop-opacity=".05"/>
+      <stop offset=".75" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity=".26"/>
+    </linearGradient>
+    <linearGradient id="__ID__-coffee" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a2b11"/><stop offset=".45" stop-color="#34170a"/><stop offset="1" stop-color="#180a04"/>
+    </linearGradient>
+    <linearGradient id="__ID__-crema" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3c985"/><stop offset="1" stop-color="#c58a40"/>
+    </linearGradient>
+    <linearGradient id="__ID__-foam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#ead5b0"/>
+    </linearGradient>
+    <radialGradient id="__ID__-screen" cx=".3" cy=".2" r="1.1">
+      <stop offset="0" class="litha-stop-glow"/><stop offset="1" stop-color="#070708"/>
+    </radialGradient>
+    <radialGradient id="__ID__-glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" class="litha-stop-lamp"/><stop offset="1" class="litha-stop-lamp0"/>
+    </radialGradient>
+    <pattern id="__ID__-grille" patternUnits="userSpaceOnUse" width="14" height="14">
+      <rect width="14" height="14" fill="url(#__ID__-chrome)"/>
+      <rect x="3" y="4" width="8" height="5" rx="2.5" fill="#09090a"/>
+    </pattern>
+    <filter id="__ID__-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.2"/></filter>
+    <filter id="__ID__-soft" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="__ID__-led" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3"/></filter>
+    <clipPath id="__ID__-cup"><path d="M156 288 H244 L234 370 Q233 375 228 375 H172 Q167 375 166 370 Z"/></clipPath>
+  </defs>
+
+  <!-- Ombre au sol et pieds -->
+  <ellipse cx="200" cy="418" rx="160" ry="9" fill="#000" opacity=".4" filter="url(#__ID__-soft)"/>
+  <rect x="64" y="396" width="48" height="16" rx="6" fill="#09090a"/>
+  <rect x="288" y="396" width="48" height="16" rx="6" fill="#09090a"/>
+
+  <!-- Carrosserie -->
+  <rect x="40" y="26" width="320" height="356" rx="30" fill="url(#__ID__-body)"/>
+  <rect x="40.75" y="26.75" width="318.5" height="354.5" rx="29.5" fill="none" stroke="#fff" stroke-opacity=".13" stroke-width="1.5"/>
+  <path d="M55 70 Q49 210 55 350" stroke="#fff" stroke-opacity=".10" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M345 80 Q350 200 345 330" stroke="#000" stroke-opacity=".25" stroke-width="6" fill="none" stroke-linecap="round"/>
+
+  <!-- Bandeau chromé supérieur -->
+  <rect x="52" y="34" width="296" height="14" rx="7" fill="url(#__ID__-chrome)"/>
+  <rect x="62" y="36" width="276" height="2" rx="1" fill="#fff" opacity=".75"/>
+  <text x="200" y="67" text-anchor="middle" class="litha-brand">LITHA ESPRESSO</text>
+
+  <!-- Écran de contrôle -->
+  <rect x="64" y="76" width="272" height="68" rx="13" fill="#050506" stroke="url(#__ID__-chrome)" stroke-width="2.5"/>
+  <rect x="71" y="83" width="258" height="54" rx="8" fill="url(#__ID__-screen)"/>
+  <text class="litha-screen-label" x="84" y="102">ESPRESSO</text>
+  <text class="litha-screen-pct" x="316" y="124" text-anchor="end"></text>
+  <rect class="litha-screen-track" x="84" y="116" width="140" height="4" rx="2"/>
+  <rect class="litha-screen-fill" x="84" y="116" width="140" height="4" rx="2"/>
+  <path d="M71 91 Q71 83 79 83 H200 L168 137 H79 Q71 137 71 129 Z" fill="#fff" opacity=".045"/>
+
+  <!-- Boutons, manomètre, voyants -->
+  <circle cx="92" cy="172" r="14" fill="#0a0a0b"/>
+  <circle cx="92" cy="172" r="12" fill="url(#__ID__-chromeH)"/><circle cx="92" cy="172" r="7.5" fill="#17171a"/>
+  <path d="M92 165.5 V172" stroke="#e8e8ea" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="132" cy="172" r="14" fill="#0a0a0b"/>
+  <circle cx="132" cy="172" r="12" fill="url(#__ID__-chromeH)"/><circle cx="132" cy="172" r="7.5" fill="#17171a"/>
+  <path d="M132 165.5 V172" stroke="#e8e8ea" stroke-width="1.6" stroke-linecap="round" transform="rotate(48 132 172)"/>
+
+  <circle cx="200" cy="172" r="19" fill="url(#__ID__-chrome)"/>
+  <circle cx="200" cy="172" r="15.5" fill="#f4f1ea"/>
+  <path d="M188 180 A14 14 0 0 1 212 180" stroke="#c9c4ba" stroke-width="1.2" fill="none"/>
+  <g class="litha-needle"><path d="M200 172 L200 159.5" stroke="#c0392b" stroke-width="1.8" stroke-linecap="round"/></g>
+  <circle cx="200" cy="172" r="2.6" fill="#222"/>
+  <ellipse cx="193" cy="164" rx="8" ry="4" fill="#fff" opacity=".35" transform="rotate(-30 193 164)"/>
+
+  <g class="litha-leds">
+    <circle class="litha-led-halo litha-led-power" cx="262" cy="172" r="6" filter="url(#__ID__-led)"/>
+    <circle class="litha-led litha-led-power" cx="262" cy="172" r="5"/>
+    <circle class="litha-led-halo litha-led-brew" cx="288" cy="172" r="6" filter="url(#__ID__-led)"/>
+    <circle class="litha-led litha-led-brew" cx="288" cy="172" r="5"/>
+    <circle class="litha-led-halo litha-led-done" cx="314" cy="172" r="6" filter="url(#__ID__-led)"/>
+    <circle class="litha-led litha-led-done" cx="314" cy="172" r="5"/>
+  </g>
+
+  <!-- Niche -->
+  <rect x="62" y="252" width="276" height="128" rx="16" fill="url(#__ID__-alcove)"/>
+  <rect x="62" y="252" width="276" height="128" rx="16" fill="url(#__ID__-sheen)"/>
+  <rect x="62.5" y="252.5" width="275" height="127" rx="15.5" fill="none" stroke="#fff" stroke-opacity=".07"/>
+  <ellipse class="litha-lamp" cx="200" cy="336" rx="110" ry="44" fill="url(#__ID__-glow)"/>
+
+  <!-- Buse vapeur -->
+  <circle cx="92" cy="206" r="7" fill="url(#__ID__-chromeH)"/>
+  <path d="M92 213 V300 Q92 312 104 312" stroke="#0a0a0b" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M92 213 V300 Q92 312 104 312" stroke="url(#__ID__-chromeH)" stroke-width="5" fill="none" stroke-linecap="round"/>
+
+  <!-- Groupe, porte-filtre, buse -->
+  <rect x="140" y="198" width="120" height="42" rx="11" fill="url(#__ID__-chrome)"/>
+  <rect x="140" y="198" width="120" height="42" rx="11" fill="none" stroke="#000" stroke-opacity=".3"/>
+  <rect x="152" y="206" width="96" height="3" rx="1.5" fill="#fff" opacity=".7"/>
+  <rect x="152" y="226" width="96" height="2" rx="1" fill="#000" opacity=".2"/>
+  <rect x="242" y="241" width="66" height="9" rx="4.5" fill="#0c0c0e"/>
+  <rect x="242" y="241" width="66" height="2.5" rx="1.25" fill="#fff" opacity=".18"/>
+  <rect x="156" y="238" width="88" height="12" rx="5" fill="url(#__ID__-chromeH)"/>
+  <rect x="189" y="248" width="22" height="11" rx="3" fill="url(#__ID__-chrome)"/>
+  <rect x="195" y="256" width="10" height="3" rx="1.5" fill="#08080a"/>
+
+  <!-- Verre : fond -->
+  <path d="M156 288 H244 L234 370 Q233 375 228 375 H172 Q167 375 166 370 Z" fill="#fff" fill-opacity=".035"/>
+
+  <!-- Filet de café -->
+  <g class="litha-stream">
+    <rect x="197.4" y="258" width="5.2" height="118" rx="2.6" fill="url(#__ID__-coffee)"/>
+    <rect x="198.2" y="258" width="1.4" height="118" rx="0.7" fill="#fff" opacity=".22"/>
+    <line class="litha-stream-flow" x1="201" y1="258" x2="201" y2="376"/>
+  </g>
+
+  <!-- Liquide -->
+  <g clip-path="url(#__ID__-cup)">
+    <g class="litha-liquid">
+      <rect class="litha-coffee" x="140" y="288" width="120" height="100" fill="url(#__ID__-coffee)"/>
+      <rect class="litha-tint" x="140" y="288" width="120" height="100"/>
+      <path class="litha-foam" d="M140 288 H260 V309 Q245 318 230 309 T200 309 T170 309 T140 309 Z" fill="url(#__ID__-foam)"/>
+      <rect class="litha-crema" x="140" y="288" width="120" height="9" fill="url(#__ID__-crema)"/>
+      <ellipse class="litha-surface" cx="200" cy="288" rx="54" ry="4.6"/>
+      <ellipse class="litha-ripple" cx="200" cy="288.6" rx="9" ry="2.2"/>
+    </g>
+  </g>
+
+  <!-- Verre : face -->
+  <path d="M156 288 H244 L234 370 Q233 375 228 375 H172 Q167 375 166 370 Z" fill="url(#__ID__-glass)" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/>
+  <path d="M165 298 L171 364" stroke="#fff" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+  <path d="M235 304 L231 352" stroke="#fff" stroke-opacity=".2" stroke-width="2" stroke-linecap="round"/>
+  <path d="M168 369 Q200 376 232 369" stroke="#fff" stroke-opacity=".28" stroke-width="2" fill="none"/>
+  <ellipse cx="200" cy="288" rx="44" ry="5.2" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.3"/>
+
+  <!-- Vapeur -->
+  <g class="litha-steam" filter="url(#__ID__-blur)">
+    <path class="litha-wisp litha-w1" d="M177 284 C169 268 187 260 179 244 S189 226 181 210"/>
+    <path class="litha-wisp litha-w2" d="M221 284 C213 270 231 262 223 246 S233 228 225 212"/>
+    <path class="litha-wisp litha-w3" d="M238 286 C232 274 246 266 240 252 S248 238 243 226"/>
+  </g>
+
+  <!-- Plateau égouttoir -->
+  <rect x="50" y="376" width="300" height="24" rx="8" fill="url(#__ID__-chrome)"/>
+  <rect x="60" y="381" width="280" height="14" rx="4" fill="url(#__ID__-grille)"/>
+  <rect x="60" y="381" width="280" height="14" rx="4" fill="none" stroke="#000" stroke-opacity=".5"/>
+  <rect x="54" y="376.5" width="292" height="1.6" rx=".8" fill="#fff" opacity=".8"/>
+</svg>

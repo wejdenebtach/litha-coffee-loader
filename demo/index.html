@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Litha Coffee Loader — un chargement qui a du corps</title>
+  <meta name="description" content="Composant JavaScript autonome : une machine à café SVG remplit une tasse en fonction de la vraie progression de votre application.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./demo.css">
+</head>
+<body>
+  <a class="skip" href="#essayer">Aller à la démonstration</a>
+
+  <header class="top">
+    <span class="wordmark">Litha Coffee Loader</span>
+    <nav aria-label="Sections">
+      <a href="#essayer">Essayer</a>
+      <a href="#integration">Intégration</a>
+      <a href="#documentation">Documentation</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="h-title">
+      <div class="hero-copy">
+        <h1 id="h-title">Un chargement qui a du corps.</h1>
+        <p class="lead">Litha Coffee Loader transforme l’attente en espresso. Une modale, une machine dessinée en SVG, une tasse qui se remplit exactement au rythme de la progression réelle de votre application.</p>
+        <div class="cta-row">
+          <button class="btn btn-primary" id="cta-start" type="button">Start Coffee Experience</button>
+          <a class="btn btn-ghost" href="#essayer">Régler les options</a>
+        </div>
+        <ul class="facts">
+          <li>JavaScript vanilla, sans dépendance</li>
+          <li>Modale accessible, clavier et lecteurs d’écran</li>
+          <li>Progression réelle, jamais inventée</li>
+        </ul>
+      </div>
+      <div class="hero-machine" id="hero-machine" aria-hidden="true"></div>
+    </section>
+
+    <section class="playground" id="essayer" aria-labelledby="p-title">
+      <h2 id="p-title">Essayer toutes les options</h2>
+      <p class="section-lead">Tout se règle ici, sans toucher au code. La modale s’ouvre dans l’aperçu, les commandes restent utilisables pendant le chargement.</p>
+
+      <div class="pg-grid">
+        <form class="controls" onsubmit="return false" aria-label="Options du loader">
+          <fieldset>
+            <legend>Boisson</legend>
+            <div class="seg" role="radiogroup">
+              <label><input type="radio" name="beverage" value="espresso" checked><span>Espresso</span></label>
+              <label><input type="radio" name="beverage" value="long"><span>Café long</span></label>
+              <label><input type="radio" name="beverage" value="cappuccino"><span>Cappuccino</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Thème de la modale</legend>
+            <div class="seg" role="radiogroup">
+              <label><input type="radio" name="theme" value="dark" checked><span>Sombre</span></label>
+              <label><input type="radio" name="theme" value="light"><span>Clair</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="row2">
+            <legend>Couleurs</legend>
+            <label class="color"><span>Carrosserie</span><input type="color" id="primaryColor" value="#1f1f23"></label>
+            <label class="color"><span>Accent</span><input type="color" id="accentColor" value="#e8892b"></label>
+            <button class="link" type="button" id="reset-colors">Réinitialiser</button>
+          </fieldset>
+
+          <fieldset>
+            <legend>Texte et options</legend>
+            <label class="field"><span>Message fixe (vide : messages humoristiques)</span>
+              <input type="text" id="message" placeholder="Votre café se prépare..." autocomplete="off"></label>
+            <label class="check"><input type="checkbox" id="showPercentage" checked> Afficher le pourcentage</label>
+            <label class="check"><input type="checkbox" id="sound"> Carillon à la fin (désactivé par défaut)</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Progression</legend>
+            <label class="field"><span>Valeur envoyée avec <code>setProgress()</code> : <output id="slider-out" for="slider">40 %</output></span>
+              <input type="range" id="slider" min="0" max="100" step="1" value="40"></label>
+            <div class="btns">
+              <button class="btn btn-primary" type="button" id="b-indet">Lancer en indéterminé</button>
+              <button class="btn btn-soft" type="button" id="b-det">Lancer en déterminé</button>
+              <button class="btn btn-soft" type="button" id="b-sim">Simuler un vrai chargement</button>
+            </div>
+            <div class="btns">
+              <button class="btn btn-ghost" type="button" id="b-stop">stop()</button>
+              <button class="btn btn-ghost" type="button" id="b-destroy">destroy()</button>
+            </div>
+            <p class="hint"><strong>Indéterminé :</strong> animation continue, aucun pourcentage. <strong>Déterminé :</strong> le slider joue le rôle de votre application. La simulation envoie des valeurs au composant ; il n’en invente jamais.</p>
+          </fieldset>
+        </form>
+
+        <div class="preview-col">
+          <div class="stage" id="stage"><p class="stage-empty">L’aperçu s’ouvre ici.<br>Lancez un chargement.</p></div>
+          <div class="log" aria-label="Journal des callbacks"><p class="log-title">Callbacks</p><ol id="log" reversed></ol></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="integration" id="integration" aria-labelledby="i-title">
+      <h2 id="i-title">Intégration en quelques lignes</h2>
+      <p class="section-lead">Le code ci-dessous se met à jour avec vos réglages.</p>
+      <pre class="code"><code id="snippet"></code></pre>
+      <button class="btn btn-soft" type="button" id="copy">Copier le code</button>
+      <span class="copied" id="copied" role="status"></span>
+    </section>
+
+    <section class="docs" id="documentation" aria-labelledby="d-title">
+      <h2 id="d-title">Documentation rapide</h2>
+
+      <h3>Installation <small>(une fois le package publié)</small></h3>
+      <pre class="code"><code>npm install litha-coffee-loader-js</code></pre>
+
+      <h3>Deux modes</h3>
+      <div class="two">
+        <div><h4>Indéterminé</h4><p>Vous appelez <code>start()</code> sans fournir de progression. La tasse reçoit du café en continu, aucun pourcentage n’est affiché.</p></div>
+        <div><h4>Déterminé</h4><p>Dès le premier <code>setProgress(n)</code>, la tasse se remplit de 0 à 100 %. À 100 %, l’écran « Votre café est prêt ! » apparaît et <code>onComplete</code> est appelé.</p></div>
+      </div>
+
+      <h3>Méthodes</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Méthode</th><th scope="col">Rôle</th></tr></thead>
+        <tbody>
+          <tr><td><code>start()</code></td><td>Ouvre la modale (mode indéterminé).</td></tr>
+          <tr><td><code>setProgress(0–100)</code></td><td>Passe en mode déterminé. Lève <code>TypeError</code> ou <code>RangeError</code> si la valeur est invalide.</td></tr>
+          <tr><td><code>stop()</code></td><td>Ferme la modale et remet l’instance à zéro.</td></tr>
+          <tr><td><code>update(options)</code></td><td>Change thème, boisson, couleurs ou messages à chaud.</td></tr>
+          <tr><td><code>destroy()</code></td><td>Retire le DOM, les écouteurs et les minuteurs.</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3>Options</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Option</th><th scope="col">Défaut</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+          <tr><td><code>beverage</code></td><td><code>"espresso"</code></td><td><code>espresso</code>, <code>long</code> ou <code>cappuccino</code>.</td></tr>
+          <tr><td><code>theme</code></td><td><code>"dark"</code></td><td><code>dark</code> ou <code>light</code>.</td></tr>
+          <tr><td><code>message</code> / <code>messages</code></td><td>messages humoristiques</td><td>Un message fixe, ou une liste qui défile.</td></tr>
+          <tr><td><code>primaryColor</code>, <code>accentColor</code></td><td>anthracite, orange café</td><td>Carrosserie de la machine, voyants, barre et bouton.</td></tr>
+          <tr><td><code>duration</code></td><td><code>5000</code></td><td>Cycle des messages, en millisecondes.</td></tr>
+          <tr><td><code>showPercentage</code></td><td><code>true</code></td><td>Pourcentage en mode déterminé.</td></tr>
+          <tr><td><code>sound</code></td><td><code>false</code></td><td>Carillon à la fin. Jamais joué automatiquement au chargement.</td></tr>
+          <tr><td><code>container</code></td><td><code>document.body</code></td><td>Limite la modale à un élément de la page.</td></tr>
+          <tr><td><code>onComplete</code>, <code>onClose</code></td><td>—</td><td>Callbacks. <code>onClose</code> reçoit la raison de la fermeture.</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3>Accessibilité</h3>
+      <p>Rôle <code>dialog</code> modal, focus déplacé dans la boîte puis rendu à l’élément d’origine, <code>Échap</code> pour fermer, barre <code>progressbar</code> avec valeur, et animations coupées avec <code>prefers-reduced-motion</code>.</p>
+    </section>
+  </main>
+
+  <footer class="foot"><span>Litha Coffee Loader · MIT</span><span>Créé pour le défi de la Nuit de l’Info</span></footer>
+
+  <script type="module" src="./demo.js"></script>
+</body>
+</html>
