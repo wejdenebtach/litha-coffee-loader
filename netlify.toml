@@ -1,0 +1,4 @@
+[build]
+  # Build the demo page (the default `npm run build` only produces the npm library bundles, with no index.html)
+  command = "npm run build:demo"
+  publish = "dist-demo"
